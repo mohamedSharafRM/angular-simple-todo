@@ -1,0 +1,19 @@
+<div class="todo-container">
+    <h1>To-Do List</h1>
+
+    <input type="text" placeholder="Add a new task..." [(ngModel)]="newTaskTitle"/>
+    <app-button label="Add Task" [variant]="'primary'" (btnClick)="addTask()" />
+    <ul class="todos-list">
+        @if( todoslist.length == 0) {
+            <h4>No tasks available. Please add a task.</h4>
+        }@else{
+                @for (task of todoslist; track $index) {
+                        <li>
+                            <input type="checkbox" [(ngModel)]="task.compeleted"/>
+                            <p [ngClass]="task.compeleted? 'compeleted' : 'notcompeleted' ">{{task.title}}</p>
+                            <app-button label="Delete" [variant]="'danger'" (btnClick)="deleteTask($index)" />
+                        </li>
+        }
+    }
+    </ul>
+</div>

@@ -1,0 +1,68 @@
+.todo-container {
+    margin: 30px auto;
+    padding: 20px;
+    width: 600px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fafafa;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.todo-container h1{
+    margin-bottom: 15px;
+}
+
+.todo-container input[type="text"] {
+    width: 75%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+.todos-list {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.todos-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #eee;
+    transition: 0.2s ease;
+}
+
+.todos-list li:hover {
+    background: #f3f3f3;
+}
+
+.todos-list li input[type="checkbox"] {
+    transform: scale(1.3);
+    cursor: pointer;
+}
+
+.compeleted {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.notcompeleted {
+    color: black;
+}
+
+.todos-list li p {
+    flex: 1;
+    text-align: left;
+    margin: 0;
+    font-size: 17px;
+}
